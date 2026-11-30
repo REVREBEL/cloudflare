@@ -1,0 +1,8 @@
+# Local Wrangler development only. Copy to .dev.vars and replace placeholders.
+# Never commit .dev.vars or real credentials.
+# Production deployment uses apps/ip-sync-worker/.env via npm run deploy:ip-sync.
+DRY_RUN="true"
+CLOUDFLARE_ACCOUNT_ID="REPLACE_WITH_32_CHARACTER_ACCOUNT_ID"
+CLOUDFLARE_LIST_ID="REPLACE_WITH_32_CHARACTER_LIST_ID"
+CLOUDFLARE_API_TOKEN="REPLACE_WITH_SCOPED_CLOUDFLARE_TOKEN"
+LOCALIP="{192.0.2.10,192.0.2.11}"
